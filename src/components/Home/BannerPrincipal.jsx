@@ -20,7 +20,7 @@ const BannerPrincipal = () => {
           <p className="text-danger fw-bold text-uppercase m-0">
             Beats Solo
           </p>
-          <h1 className="display-4 fw-bolder mb-3" style={{ lineHeight: 1.1 }}>
+          <h1 className="display-4 fw-bolder mb-3 banner-heading">
             Auriculares <br />
             <span className="text-dark">Inalámbricos</span>
           </h1>
@@ -44,10 +44,10 @@ const BannerPrincipal = () => {
           lg={6} 
           className="banner-principal-image-container order-1 order-lg-2"
         >
-          <Image 
+          <Image
             src={auricularesBanner}
-            alt="Auriculares" 
-            fluid 
+            alt="Auriculares inalámbricos Beats Solo - Promoción especial"
+            fluid
             className="banner-principal-image shadow-sm"
           />
         </Col>

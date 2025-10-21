@@ -12,9 +12,11 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-.nav-link-custom {
+/* Increased specificity to override Bootstrap without !important */
+.navbar .nav-link-custom,
+a.nav-link-custom {
   position: relative; /* Necesario para posicionar la línea debajo */
-  padding-bottom: 5px !important; /* Ajusta el espacio debajo del texto */
+  padding-bottom: 5px; /* Ajusta el espacio debajo del texto */
   transition: color 0.3s ease; /* Transición suave para el color del texto */
 }
 
@@ -28,8 +30,10 @@
   background-color: #e53935; /* Un color de acento, puedes usar el rojo del diseño */
   transition: width 0.3s ease-in-out; /* Transición suave para el ancho */
 }
-.nav-link-custom:hover {
-  color: #e53935 !important; /* Cambia el color del texto al hacer hover */
+
+.navbar .nav-link-custom:hover,
+a.nav-link-custom:hover {
+  color: #e53935; /* Cambia el color del texto al hacer hover */
 }
 
 .nav-link-custom:hover::after {

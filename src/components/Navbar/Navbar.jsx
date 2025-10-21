@@ -1,18 +1,19 @@
 import React from 'react';
 import { Navbar, Nav, Container } from 'react-bootstrap';
 import { NavLink } from 'react-router-dom';
-import { FaUser, FaSearch, FaShoppingCart } from 'react-icons/fa'; 
+import { FaUser, FaSearch, FaShoppingCart } from 'react-icons/fa';
+import './Navbar.css'; 
 
 // Componente para los iconos de utilidad (Login, Búsqueda, Carrito)
 // Esto evita duplicar el JSX de los iconos
 const UtilityIcons = () => (
     <div className="d-flex align-items-center">
-        <NavLink to="/search" className="text-dark fs-5 p-2 nav-link-custom"><FaSearch /></NavLink>
-        <NavLink to="/cart" className="text-dark fs-5 p-2 position-relative nav-link-custom">
+        <NavLink to="/search" className="text-dark fs-5 p-2 nav-link-custom" aria-label="Buscar productos"><FaSearch /></NavLink>
+        <NavLink to="/cart" className="text-dark fs-5 p-2 position-relative nav-link-custom" aria-label="Carrito de compras">
             <FaShoppingCart />
-            <span style={{ position: 'absolute', top: '0px', right: '-2px', fontSize: '0.6em', backgroundColor: 'red', color: 'white', borderRadius: '50%', padding: '2px 5px', lineHeight: '1', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>0</span>
+            <span className="cart-badge">0</span>
         </NavLink>
-        <NavLink to="/login" className="text-dark fs-5 p-2 nav-link-custom"><FaUser /></NavLink>
+        <NavLink to="/login" className="text-dark fs-5 p-2 nav-link-custom" aria-label="Iniciar sesión"><FaUser /></NavLink>
     </div>
 );
 

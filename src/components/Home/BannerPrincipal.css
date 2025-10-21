@@ -3,6 +3,11 @@
   margin-top: 6rem; /* Evita solaparse con el navbar */
 }
 
+/* 🔹 Banner heading style */
+.banner-heading {
+  line-height: 1.1;
+}
+
 /* 🔹 Imagen contenedor */
 .banner-principal-image-container {
   display: flex;
